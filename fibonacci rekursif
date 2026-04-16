@@ -1,0 +1,16 @@
+def input_data():
+    nama = input("Masukkan nama: ")
+    nim = input("Masukkan NIM: ")
+    return nama, nim
+
+def fibonacci(n):
+    if n <= 1:
+        return n
+    else:
+        return fibonacci(n - 1) + fibonacci(n - 2)
+
+# input data mahasiswa
+nama, nim = input_data()
+
+n = int(input("Masukkan nilai n: "))
+print("Fibonacci:", fibonacci(n))

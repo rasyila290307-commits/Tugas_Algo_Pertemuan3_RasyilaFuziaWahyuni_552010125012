@@ -1,0 +1,16 @@
+def input_data():
+    nama = input("Masukkan nama: ")
+    nim = input("Masukkan NIM: ")
+    return nama, nim
+
+def jumlah_rekursif(n):
+    if n == 1:
+        return 1
+    else:
+        return n + jumlah_rekursif(n - 1)
+
+# panggil fungsi input data
+nama, nim = input_data()
+
+n = int(input("Masukkan nilai n: "))
+print("Jumlah:", jumlah_rekursif(n))

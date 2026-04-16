@@ -1,0 +1,19 @@
+def input_data():
+    nama = input("Masukkan nama: ")
+    nim = input("Masukkan NIM: ")
+    return nama, nim
+
+def faktorial_rekursif(n):
+    if n == 0:
+        return 1
+    else:
+        return n * faktorial_rekursif(n - 1)
+
+# Memanggil fungsi input data
+nama, nim = input_data()
+
+# Input nilai n
+n = int(input("Masukkan nilai n: "))
+
+# Output
+print("Hasil (Rekursif):", faktorial_rekursif(n))
